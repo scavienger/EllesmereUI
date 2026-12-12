@@ -12575,6 +12575,10 @@ L["In the hills of the Riverglades, on the east coast of the Eastern Kingdoms."]
 L["On Alcaz Island, in the far northeast of Dustwallow Marsh."] = "먼지진흙 습지대 최북동쪽의 알카즈 섬에 있습니다."
 L["In northern Azshara, behind the Furbolg Gates."] = "아즈샤라 북부 펄볼그 성문 너머에 있습니다."
 L["In the hills of Un'Goro Crater, near Marshal's Refuge."] = "운고로 분화구 마샬의 야영지 근처 언덕에 있습니다."
+L["In the Wyrmbog, in southern Dustwallow Marsh. It needs its attunement."] = "먼지진흙 습지대 남부의 용의 둥지에 있습니다. 입장 퀘스트를 완료해야 합니다."
+L["At the top of Mount Hyjal, near Nordrassil: the gate at the east end of the Summit of Eternity."] = "하이잘 산 꼭대기 놀드랏실 근처, 영원의 정상 동쪽 끝에 있는 관문입니다."
+L["In the hills of east-central Mount Hyjal. A third way in is the portal behind Blackmaw Hold's last boss."] = "하이잘 산 중동부 언덕에 있습니다. 검은아귀 요새 마지막 우두머리 뒤의 차원문으로도 들어갈 수 있습니다."
+L["In Winterspring, at the Ruins of Kel'Theril, south of Lake Kel'Theril."] = "여명의 설원 켈테릴 호수 남쪽의 켈테릴의 폐허에 있습니다."
 L["Leader Text Size"] = "파티장 글자 크기"
 L["Size of the level and zone line."] = "레벨과 지역 줄의 글자 크기입니다."
 L["Activity Text Size"] = "활동 글자 크기"
@@ -13429,3 +13433,21 @@ L["The Equipment Manager's icon picker no longer crops its icons to the center a
 L["Buff durations no longer disappear in combat outside instances on the 12.2 PTR."] = "12.2 PTR에서 인스턴스 던전 외부 전투 중 강화 효과 지속 시간이 사라지던 문제를 수정했습니다."
 L["Frigid Power Glow now explains when Show Glows Only in Combat keeps it hidden outside combat."] = "'전투 중일 때만 반짝임 표시' 옵션으로 인해 전투 외에서 숨겨질 때 '혹한의 힘 반짝임'이 이를 안내하도록 개선했습니다."
 L["Brazilian Portuguese, Spanish and Traditional Chinese translations updated."] = "브라질 포르투갈어, 스페인어 및 중국어 번체 번역을 업데이트했습니다."
+
+-- ============================================================================
+-- v10.1.2 패치 노트 (Patch Notes v10.1.2)
+-- ============================================================================
+-- 주요 기능 (Features)
+L["The Flight Timer's early exit can hide Blizzard's leave button while you fly"] = "비행 중 비행 시간 바의 조기 착륙 버튼을 사용할 때 블리자드 기본 내리기 버튼을 숨길 수 있습니다"
+L["The Fishing Key can leave your pole in your bags instead of equipping it"] = "낚시 단축키를 눌렀을 때 낚싯대를 착용하지 않고 가방에 그대로 둘 수 있습니다"
+L["Gold by Faction"] = "진영별 골드 표시"
+L["The gold summaries can list only your current faction's characters"] = "골드 요약에 현재 진영의 캐릭터만 표시하도록 설정할 수 있습니다"
+
+-- 수정 사항 (Fixes)
+L["Glow and Shadow borders on the Game Menu, Ready Check, popups and right-click menus now round their corners as set."] = "게임 메뉴, 준비 확인, 팝업 및 우클릭 메뉴의 반짝임과 그림자 테두리에도 설정한 모서리 곡률이 정상 적용됩니다."
+L["Decimals now show on an Arcane Blast Tracking Bar."] = "비전 작렬 추적 바에 소수점 시간이 정상 표시됩니다."
+L["The border and cast bar border now keep the opacity set on their color."] = "테두리와 시전 바 테두리가 색상에 설정한 불투명도를 정상적으로 유지합니다."
+L["With an imbue and an oil or stone on a weapon, every row of the Buffs bar now starts at the bar's edge."] = "무기에 마법부여와 오일 또는 숫돌이 함께 적용된 상태에서도 '강화 효과' 바의 모든 줄이 바 가장자리에서 정상적으로 시작됩니다."
+L["The Health Bar Color indicator shows its color again on the 12.2 PTR instead of white."] = "12.2 PTR에서 '생명력 바 색상' 표시기가 흰색 대신 설정한 색상을 다시 정상 표시합니다."
+L["Raid frames now show groups 7 and 8, so 40-player raids show in full."] = "공격대 프레임에 7파티와 8파티가 표시되어 40인 공격대 전체가 정상적으로 보입니다."
+L["Korean translations updated."] = "한국어 번역을 업데이트했습니다."
